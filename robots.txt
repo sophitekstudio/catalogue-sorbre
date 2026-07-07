@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sophitekstudio.github.io/catalogue-sorbre/sitemap.xml
